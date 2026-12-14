@@ -1,0 +1,37 @@
+*{
+border: 0;
+padding: 0;
+margin: 0;
+text-decoration: none;
+list-style: none;
+box-sizing: border-box;
+}
+
+:root{
+--color-surface: #FFF9F4;
+--color-primary: #F4B8C8;
+--color-primary-hover: #D59CAB;
+--color-mocha: #806D69;
+--color-espresso: #302727;
+--color-babypink: #F4B8C8;
+--color-babyorange: #FFD0A8;
+--color-babyyellow: #FFF0AE;
+--color-babygreen: #BDE5CB;
+--color-babyblue: #B9DDF2;
+--color-babypurple: #D8C5EF;
+--color-babyred: #F5A9A9;
+--color-soft: #FFECEF;
+--color-product: #D9D9D9;
+
+--font-size-h1: 64px;  
+--font-size-h2: 60px;  
+--font-size-h3: 36px;  
+--font-size-h4: 24px;  
+--font-size-h5: 20px;  
+--font-size-body: 15px;  
+
+
+--font-title: "Fredoka", sans-serif;  
+--font-body: "Poppins", sans-serif;
+
+}
